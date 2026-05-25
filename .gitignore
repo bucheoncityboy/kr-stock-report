@@ -43,6 +43,9 @@ models/
 samsung_report.html
 samsung_electronics_report_*.md
 
+# Samsung demo script
+generate_samsung_report.py
+
 # Logs
 *.log
 .pytest_cache/
