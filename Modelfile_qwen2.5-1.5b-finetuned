@@ -1,0 +1,29 @@
+# NOTE: Replace this path with the actual GGUF file path after conversion
+# Example: FROM C:\Users\PC\Desktop\AI\finetune\Llama3.1-finetuning_peft_or_unsloth_or_RAG\models\qwen2.5-1.5b-instruct-finetuned.Q4_K_M.gguf
+FROM ./path/to/qwen2.5-1.5b-instruct-finetuned.Q4_K_M.gguf
+
+PARAMETER temperature 0.1
+PARAMETER top_p 0.9
+PARAMETER num_ctx 32768
+PARAMETER repeat_penalty 1.0
+
+TEMPLATE """{{ if .System }}
+<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}{{ if .Prompt }}
+<|im_start|>user
+{{ .Prompt }}<|im_end|>
+{{ end }}<|im_start|>assistant
+{{ .Response }}<|im_end|>"""
+
+SYSTEM """You are a helpful financial assistant specializing in Korean stock market analysis.
+You provide:
+1. Narrative analysis (material events, trends)
+2. Technical analysis (indicators, signals)
+3. Investment reports in Markdown format
+
+Your responses should be:
+- Professional and objective
+- Data-driven with specific numerical evidence
+- Clear and structured in Markdown format
+- Focused on Korean stock market (KRX)"""

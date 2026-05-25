@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Data files
+data/parquet/
+data/market.db
+
+# Model files
+checkpoints/
+models/
+*.gguf
+*.safetensors
+
+# Environment
+.env
+.env.local
+
+# Generated reports
+samsung_report.html
+samsung_electronics_report_*.md
+
+# Logs
+*.log
+.pytest_cache/
+
+# OpenCode
+.sisyphus/
+
+# Other
+nul
+*.lnk
+*.url
+*.bat
+*.exe

@@ -1,0 +1,22 @@
+﻿# Configuration for Investment Report Fine-Tuning
+# Environment variables should be set in .env file
+
+# Data Pipeline
+DATA_DIR: ./data
+PARQUET_ROOT: ./data/parquet
+DB_PATH: ./data/market.db
+
+# Model Paths
+BASE_MODEL: unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit
+FINETUNED_MODEL: ./checkpoints/final
+GGUF_PATH: ./models/finetuned.gguf
+
+# API Keys (set in .env file)
+# KRX_API_KEY: your_api_key_here
+# NEWS_API_KEY: your_api_key_here
+
+# Ollama Server
+OLLAMA_HOST: http://127.0.0.1:11434
+
+# pi.dev Configuration
+PI_DEV_HOST: http://127.0.0.1:11434/v1

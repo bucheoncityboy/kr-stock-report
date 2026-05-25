@@ -1,0 +1,23 @@
+{
+  "dataset_name": "financial-instruction-tuning",
+  "total_samples": 68968,
+  "split_summary": {
+    "train": 55174,
+    "validation": 6896,
+    "test": 6898
+  },
+  "sources": {
+    "gbharti/finance-alpaca": 68911,
+    "taetae030/fin-term-instruct": 57
+  },
+  "languages": {
+    "en": 68911,
+    "ko": 57
+  },
+  "files": {
+    "train": "C:\\Users\\PC\\Desktop\\AI\\finetune\\src\\data_pipeline\\financial_data\\train.json",
+    "validation": "C:\\Users\\PC\\Desktop\\AI\\finetune\\src\\data_pipeline\\financial_data\\validation.json",
+    "test": "C:\\Users\\PC\\Desktop\\AI\\finetune\\src\\data_pipeline\\financial_data\\test.json"
+  },
+  "random_seed": 42
+}
